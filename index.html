@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>יאיר טל מרקוביץ - אתר אישי</title>
+    <!-- פונט Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* עיצוב כללי */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Heebo', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* מסך פתיחה */
+        header {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 5rem;
+            font-weight: 900;
+            margin: 0;
+            letter-spacing: -2px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .scroll-down {
+            position: absolute;
+            bottom: 30px;
+            font-size: 1.5rem;
+            animation: bounce 2s infinite;
+        }
+
+        /* חלק האודות */
+        .about-section {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+            text-align: center;
+            background-color: white;
+        }
+
+        .about-content {
+            max-width: 800px;
+            line-height: 1.8;
+            font-size: 1.8rem;
+            color: #2c3e50;
+        }
+
+        .highlight {
+            color: #2a5298;
+            font-weight: 700;
+        }
+
+        /* אייקונים של תחומי עניין */
+        .interests {
+            margin-top: 40px;
+            display: flex;
+            gap: 30px;
+            font-size: 3rem;
+        }
+
+        .interest-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 1rem;
+        }
+
+        /* אנימציות */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+
+        /* התאמה לנייד */
+        @media (max-width: 600px) {
+            header h1 { font-size: 3rem; }
+            .about-content { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- מסך פתיחה -->
+    <header>
+        <h1>יאיר טל מרקוביץ</h1>
+        <div class="scroll-down">▼</div>
+    </header>
+
+    <!-- חלק המידע -->
+    <section class="about-section">
+        <div class="about-content">
+            <p>
+                שלום, אני <span class="highlight">יאיר</span>, אני בן 13.8 בכיתה ח׳ נחשון בחטיבת הראשונים הוד השרון.
+            </p>
+            <p>
+                אני אוהב לשחק <span class="highlight">כדורגל</span> וללכת ל<span class="highlight">צופים</span> ואני גם נמצא בשנה ב׳ בתוכנית ההאצה של <span class="highlight">בר אילן</span>.
+            </p>
+        </div>
+
+        <!-- אייקונים ויזואליים -->
+        <div class="interests">
+            <div class="interest-item">⚽ <span>כדורגל</span></div>
+            <div class="interest-item">⚜️ <span>צופים</span></div>
+            <div class="interest-item">📐 <span>מתמטיקה</span></div>
+        </div>
+    </section>
+
+    <footer style="padding: 20px; text-align: center; font-size: 0.9rem; color: #888;">
+        © 2024 יאיר טל מרקוביץ - נבנה עבורך ב-AI
+    </footer>
+
+</body>
+</html>
